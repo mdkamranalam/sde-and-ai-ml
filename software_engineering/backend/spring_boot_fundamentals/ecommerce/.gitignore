@@ -1,0 +1,49 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+out/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code & Tooling ###
+.vscode/
+*.code-workspace
+.github/modernize/
+
+### OS Files ###
+.DS_Store
+Thumbs.db
+
+### Logs, Crash Dumps & Secrets ###
+*.log
+hs_err_pid*
+replay_pid*
+*.hprof
+.env
+.env.*
+!.env.example
